@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "title": "Sirjan Gostar Global Group",
+    "description": "Active holding since 1964 in the Islamic Republic of Iran, focused on export and transit of Iran's oil, gas, and petrochemical products"
+  },
+  "nav": {
+    "home": "Home",
+    "holding": "Holding Intro",
+    "products": "Products",
+    "departments": "Departments",
+    "about": "About",
+    "contact": "Contact",
+    "search": "Search",
+    "login": "Login",
+    "register": "Register"
+  },
+  "hero": {
+    "title": "Sirjan Gostar Global Group",
+    "subtitle": "Active holding since 1964 in the Islamic Republic of Iran, focused on export and transit of Iran's oil, gas, and petrochemical products in the region and global markets",
+    "viewProducts": "View Products",
+    "contactUs": "Contact Us"
+  },
+  "stats": {
+    "yearsActive": "Years Active",
+    "exportMarkets": "Export Markets",
+    "logisticsPartners": "Logistics Partners",
+    "productsCount": "Products"
+  },
+  "sections": {
+    "featuredProducts": "Featured Products",
+    "featuredProductsDesc": "High-quality petrochemical and polymer products",
+    "departments": "Departments",
+    "departmentsDesc": "Specialized divisions of Sirjan Gostar Group",
+    "whyUs": "Why Sirjan Gostar?",
+    "whyUsDesc": "Reasons to choose us as your business partner"
+  },
+  "whyUs": {
+    "trust": {
+      "title": "Trust & Credibility",
+      "desc": "Over 60 years of excellent track record in oil and petrochemical industry"
+    },
+    "logistics": {
+      "title": "Logistics Network",
+      "desc": "Advanced transportation infrastructure throughout the region"
+    },
+    "global": {
+      "title": "Global Network",
+      "desc": "Active presence in international markets and strategic partnerships"
+    },
+    "compliance": {
+      "title": "Compliance & Standards",
+      "desc": "Full compliance with international standards and industry regulations"
+    }
+  },
+  "holding": {
+    "title": "Holding Introduction",
+    "mission": "Mission",
+    "missionText": "Providing superior services in export and transit of oil, gas, and petrochemical products using modern technologies and expert human resources",
+    "vision": "Vision",
+    "visionText": "Becoming the largest and most reputable export holding in the Middle East region and expanding presence in global markets",
+    "structure": "Organization Structure",
+    "board": "Board of Directors",
+    "ceo": "CEO",
+    "timeline": "Timeline",
+    "timelineDesc": "Milestones in our growth and development journey"
+  },
+  "products": {
+    "title": "Products",
+    "search": "Search products...",
+    "filter": "Filter by Category",
+    "all": "All",
+    "petrochemical": "Petrochemical",
+    "polymer": "Polymer",
+    "oilGas": "Oil & Gas Derivatives",
+    "logistics": "Logistics",
+    "viewDetails": "View Details",
+    "category": "Category",
+    "tags": "Tags"
+  },
+  "departments": {
+    "title": "Departments",
+    "desc": "Specialized divisions active in Sirjan Gostar Group",
+    "relatedProducts": "Related Products",
+    "viewMore": "View More"
+  },
+  "about": {
+    "title": "About Sirjan Gostar",
+    "story": "Our Story",
+    "storyText": "Sirjan Gostar Global Group started its activities in 1964 in the Islamic Republic of Iran. The main goal of this group is the export and transit of Iran's oil, gas, and petrochemical products in the region and global markets.",
+    "values": "Our Values",
+    "valuesText": "Commitment to quality, honesty in transactions, respect for the environment, and sustainable development are our fundamental values.",
+    "compliance": "Compliance & Standards",
+    "complianceText": "We fully comply with international standards and oil and petrochemical industry regulations.",
+    "global": "Global Presence",
+    "globalText": "With an extensive network of business partners worldwide, we supply Iranian products to international markets."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're eager to hear from you",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "addressValue": "Tehran, Valiasr Street, Sirjan Tower",
+      "phone": "Phone",
+      "phoneValue": "+98 21 1234 5678",
+      "email": "Email",
+      "emailValue": "info@sirjangostar.com"
+    },
+    "map": "Our Location on Map"
+  },
+  "auth": {
+    "login": "Login to Account",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginBtn": "Login",
+    "registerBtn": "Register",
+    "fullName": "Full Name"
+  },
+  "chatbot": {
+    "title": "Smart Assistant",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "demo": "Demo Version",
+    "quickPrompts": {
+      "products": "Do you have polymer products?",
+      "contact": "What are the contact methods?",
+      "petrochemical": "What services does the petrochemical department offer?"
+    },
+    "responses": {
+      "products": "Yes, we offer a wide range of polymer products including polyethylene, polypropylene, and PVC. Visit the products section for more information.",
+      "contact": "You can reach us via phone +98 21 1234 5678 or email info@sirjangostar.com.",
+      "petrochemical": "Our petrochemical department offers export, transit, and supply services for petrochemical raw materials."
+    },
+    "welcome": "Hello! I'm the Sirjan Gostar smart assistant. How can I help you?"
+  },
+  "footer": {
+    "about": "About Us",
+    "aboutText": "Sirjan Gostar Global Group, leading holding in export of oil and petrochemical products",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Info",
+    "social": "Social Networks",
+    "rights": "All rights reserved",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "Enter your email",
+    "subscribe": "Subscribe"
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "close": "Close"
+  }
+}
+

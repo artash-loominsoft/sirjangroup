@@ -1,0 +1,351 @@
+@import "tailwindcss";
+
+/* 
+ * FONT FILES REQUIRED:
+ * Please add the following font files to /public/fonts/:
+ * - BTitr.woff2 (for headings)
+ * - BNazanin.woff2 (for body text)
+ * - BZar.woff2 (for accents/labels)
+ * 
+ * You can download Persian fonts from:
+ * - https://fontiran.com
+ * - https://virgool.io/fonts
+ * - Search for "فونت فارسی" to find free Persian fonts
+ */
+
+@font-face {
+  font-family: 'BTitr';
+  src: url('/fonts/BTitr.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BNazanin';
+  src: url('/fonts/BNazanin.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BZar';
+  src: url('/fonts/BZar.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Color Palette - Dark Industrial Theme */
+  --color-bg-primary: #0a0f0d;
+  --color-bg-secondary: #0d1512;
+  --color-bg-tertiary: #111a17;
+  --color-bg-card: rgba(17, 26, 23, 0.7);
+  
+  --color-green-dark: #0d3320;
+  --color-green-primary: #166534;
+  --color-green-light: #22c55e;
+  --color-green-glow: #10b981;
+  
+  --color-blue-dark: #0c1929;
+  --color-blue-primary: #1e40af;
+  --color-blue-light: #3b82f6;
+  --color-blue-glow: #06b6d4;
+  
+  --color-text-primary: #f0fdf4;
+  --color-text-secondary: #a7f3d0;
+  --color-text-muted: #6ee7b7;
+  
+  /* Font Families */
+  --font-heading: 'BTitr', 'Vazirmatn', 'Tahoma', sans-serif;
+  --font-body: 'BNazanin', 'Vazirmatn', 'Tahoma', sans-serif;
+  --font-accent: 'BZar', 'Vazirmatn', 'Tahoma', sans-serif;
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(17, 26, 23, 0.6);
+  --glass-border: rgba(34, 197, 94, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  font-family: var(--font-body);
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6 {
+  font-family: var(--font-heading);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: normal;
+}
+
+/* Accent text */
+.font-accent {
+  font-family: var(--font-accent);
+}
+
+/* Live Color Glow Effect */
+.page-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.page-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at top left, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at top right, rgba(6, 182, 212, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom left, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(16, 185, 129, 0.12) 0%, transparent 50%);
+  animation: glowShift 8s ease-in-out infinite alternate;
+}
+
+.page-glow::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  border-image: linear-gradient(
+    var(--glow-angle, 45deg),
+    rgba(16, 185, 129, 0.3),
+    rgba(6, 182, 212, 0.3),
+    rgba(16, 185, 129, 0.3)
+  ) 1;
+  animation: borderGlow 6s linear infinite;
+}
+
+@keyframes glowShift {
+  0% {
+    opacity: 0.6;
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    opacity: 0.8;
+    filter: hue-rotate(15deg);
+  }
+  100% {
+    opacity: 0.6;
+    filter: hue-rotate(-15deg);
+  }
+}
+
+@keyframes borderGlow {
+  0% {
+    --glow-angle: 0deg;
+    border-image: linear-gradient(0deg, rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4), rgba(16, 185, 129, 0.4)) 1;
+  }
+  25% {
+    border-image: linear-gradient(90deg, rgba(6, 182, 212, 0.4), rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4)) 1;
+  }
+  50% {
+    border-image: linear-gradient(180deg, rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4), rgba(16, 185, 129, 0.4)) 1;
+  }
+  75% {
+    border-image: linear-gradient(270deg, rgba(6, 182, 212, 0.4), rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4)) 1;
+  }
+  100% {
+    border-image: linear-gradient(360deg, rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4), rgba(16, 185, 129, 0.4)) 1;
+  }
+}
+
+/* Glassmorphism Card */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 16px;
+}
+
+.glass-card-hover {
+  transition: all 0.3s ease;
+}
+
+.glass-card-hover:hover {
+  background: rgba(17, 26, 23, 0.8);
+  border-color: rgba(34, 197, 94, 0.4);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(16, 185, 129, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-green-light), var(--color-blue-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-green-dark);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-green-primary);
+}
+
+/* Focus States */
+*:focus-visible {
+  outline: 2px solid var(--color-green-light);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: var(--color-green-primary);
+  color: white;
+}
+
+/* Button Base */
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-green-primary), var(--color-blue-primary));
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-family: var(--font-accent);
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--color-green-light), var(--color-blue-light));
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-text-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-family: var(--font-accent);
+  transition: all 0.3s ease;
+  border: 1px solid var(--color-green-primary);
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(22, 101, 52, 0.2);
+  border-color: var(--color-green-light);
+}
+
+/* Input Base */
+.input-base {
+  background: rgba(17, 26, 23, 0.8);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+.input-base:focus {
+  border-color: var(--color-green-light);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+}
+
+.input-base::placeholder {
+  color: var(--color-text-muted);
+  opacity: 0.6;
+}
+
+/* Animated Background Pattern */
+.bg-pattern {
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(16, 185, 129, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(6, 182, 212, 0.05) 0%, transparent 50%);
+}
+
+/* Map Placeholder */
+.map-placeholder {
+  background: 
+    linear-gradient(135deg, var(--color-bg-secondary), var(--color-bg-tertiary)),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23166534' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Utility Classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(16, 185, 129, 0.5);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

@@ -1,0 +1,18 @@
+# Font Files Required
+# 
+# Please add the following Persian font files to this directory:
+# 
+# 1. BTitr.woff2 - Used for headings
+# 2. BNazanin.woff2 - Used for body text
+# 3. BZar.woff2 - Used for accents and labels
+# 
+# You can download these fonts from:
+# - https://fontiran.com
+# - https://virgool.io/fonts
+# - Search for "فونت فارسی" (Persian fonts) to find free alternatives
+# 
+# Alternative fonts that work well:
+# - Vazirmatn (https://github.com/rastikerdar/vazirmatn)
+# - Shabnam (https://github.com/rastikerdar/shabnam-font)
+# - Samim (https://github.com/rastikerdar/samim-font)
+
